@@ -1,4 +1,4 @@
-const emprestimoService = require('../services/emprestimo_service');
+const emprestimoService = require("../service/emprestimo_service");
 
 async function inserir(req, res) {
   try {

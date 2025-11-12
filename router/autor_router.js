@@ -3,7 +3,7 @@ const router = express.Router();
 
 const autorController = require("../controller/autor_controller")
 
-//endpoint: /api/produtos
+//endpoint: /api/autores
 router.get('/', autorController.listar);
 router.post('/', autorController.inserir);
 router.get('/:id', autorController.buscarPorId);

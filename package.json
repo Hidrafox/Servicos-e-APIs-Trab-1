@@ -1,7 +1,6 @@
 {
   "name": "biblio_aluno2",
   "version": "1.0.0",
-  "description": "",
   "main": "app.js",
   "scripts": {
     "start": "node app.js"
@@ -11,5 +10,15 @@
   "dependencies": {
     "express": "^5.1.0",
     "jsonwebtoken": "^9.0.2"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hidrafox/Servicos-e-APIs-Trab-1.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Hidrafox/Servicos-e-APIs-Trab-1/issues"
+  },
+  "homepage": "https://github.com/Hidrafox/Servicos-e-APIs-Trab-1#readme",
+  "keywords": [],
+  "description": ""
 }

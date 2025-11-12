@@ -17,7 +17,7 @@ async function inserir(usuario) {
 async function buscarPorId(id) {
     let usuario = await usuarioRepository.buscarPorId(id);
     if(usuario) {
-        return usuario;
+        return usuarioRepository.buscarPorId(id);
     }
     else {
         throw { id: 404, msg: "Este usuario não encontrado!" }
@@ -35,7 +35,8 @@ async function buscarPorEmail(email) {
 }
 
 async function verificarLogin(usuario) {
-    if(usuario.email) {
+    console.log("Usuario",usuario);
+    if(usuario && usuario.email) {
         let usuarioCadastrado = await usuarioRepository.buscarPorEmail(usuario.email);
         if(usuarioCadastrado) {
             if(usuario.senha && usuario.senha == usuarioCadastrado.senha) {
@@ -47,7 +48,6 @@ async function verificarLogin(usuario) {
             }
         }
     }
-    console.log("ERRO", usuario.email);
     throw { id: 401, msg: "Email ou senha invalidos"};
 }
 

@@ -6,12 +6,12 @@ async function listar() {
 
 async function inserir(autor) {
     //Validar se editora tem nome e preço
-    if(autor && autor.nome && editor.pais){
+    if(autor && autor.nome && autor.pais){
         return await autorRepository.inserir(autor);
     }
     else {
         //Erro
-        throw { id: 400, msg: "Editor sem dados corretos"};
+        throw { id: 400, msg: "Autor sem dados corretos"};
     }
 }
 
@@ -31,11 +31,11 @@ async function atualizar(id, autor) {
             return autorAtualizado;
         }        
         else {
-            throw {id:404, msg: "Editora não encontrado"};
+            throw {id:404, msg: "Autor não encontrado"};
         }
     }
     else {
-        throw {id:400, msg: "Editora sem dados corretos"};
+        throw {id:400, msg: "Autor sem dados corretos"};
     }
 }
 
@@ -45,7 +45,7 @@ async function deletar(id) {
         return autor;
     }
     else {
-        throw { id: 404, msg: "Editora não encontrado!" }
+        throw { id: 404, msg: "Autor não encontrado!" }
     }
 }
 

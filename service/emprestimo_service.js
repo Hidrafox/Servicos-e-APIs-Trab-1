@@ -9,7 +9,7 @@ async function retirarLivro() {
     } 
     else{
       //Erro
-      throw { id: 400, msg: "Data de retirada, data de entrega, nome do cliente e nome dos livros incorretos."};
+      throw { id: 401, msg: "Data de retirada, data de entrega, nome do cliente e nome dos livros incorretos."};
     }
   }
   else{

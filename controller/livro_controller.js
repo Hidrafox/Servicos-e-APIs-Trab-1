@@ -1,4 +1,4 @@
-const livroService = require('../service/livro_service')
+const livroService = require('../service/livro_service');
 
 async function listar(req, res) {
     res.json(await livroService.listar());
@@ -6,6 +6,7 @@ async function listar(req, res) {
 
 async function inserir (req, res) {
     let livro = req.body;
+    const id = +req.params.id;
     try { 
         livro = await livroService.inserir(livro);
         res.status(201).json(livro);
